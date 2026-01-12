@@ -46,7 +46,7 @@ st.markdown("""
     """, unsafe_allow_html=True)
 
 
-st.sidebar.title("🎮 Dashboard Controls")
+st.sidebar.title("Dashboard Controls")
 uploaded_file = st.sidebar.file_uploader("Upload your game CSV file", type=["csv"])
 
 if uploaded_file is not None:
@@ -64,7 +64,7 @@ if uploaded_file is not None:
     filtered_df = df[(df["Genre"].isin(genre_filter)) & (df["Platform"].isin(platform_filter))]
 
    
-    st.title(" Gaming Enterprise Insights (Dark Mode)")
+    st.title(" Gaming Enterprise Insights ")
     st.markdown(f"Displaying data for **{len(filtered_df)}** games")
 
    
