@@ -67,7 +67,7 @@ if uploaded_file is not None:
     st.title(" Gaming Enterprise Insights ")
     st.markdown(f"Displaying data for **{len(filtered_df)}** games")
 
-   
+
     c1, c2, c3, c4 = st.columns(4)
     with c1:
         st.metric("Total Revenue", f"${filtered_df['RevenueUSD'].sum():,.0f}")
